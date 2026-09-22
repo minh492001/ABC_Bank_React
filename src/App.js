@@ -6,6 +6,8 @@ import Login from "./pages/login";
 import Home from "./pages/home";
 import NotFound from "./pages/notFound";
 import Profile from "./pages/profile";
+import UpdateProfile from "./pages/updateProfile";
+
 
 function App() {
   return (
@@ -18,6 +20,8 @@ function App() {
         <Route path="/home" element={<Home/>}/>
         <Route path="/" element={<Home/>}/>
         <Route path="/profile" element={<Profile/>}/>
+        <Route path="/update-profile" element={<UpdateProfile/>}/>
+        
 
 
         {/* 404 Not Found error */}

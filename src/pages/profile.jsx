@@ -104,7 +104,7 @@ const Profile = () => {
         <div className="profile-container">
             <div className="profile-header">
                 <h1>My Profile</h1>
-                <a href="/" className="btn btn-primary">Change Password</a>
+                <a href="/update-profile" className="btn btn-primary">Change Password</a>
             </div>
 
             {error && <div className="error-message">{error}</div>}
