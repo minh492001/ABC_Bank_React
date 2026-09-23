@@ -342,6 +342,38 @@
   }
 }
 
+/* FORGOT PASSWORD CSS*/
+.auth-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.password-strength {
+  margin-top: 5px;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.password-strength.weak {
+  color: #c62828;
+}
+
+.password-strength.medium {
+  color: #f57c00;
+}
+
+.password-strength.strong {
+  color: #2e7d32;
+}
+
+@media (max-width: 576px) {
+  .auth-subtitle {
+    font-size: 0.9rem;
+  }
+}
+
 /* HOME CSS */
 .home {
   min-height: calc(100vh - 160px);
