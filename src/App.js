@@ -7,7 +7,8 @@ import Home from "./pages/home";
 import NotFound from "./pages/notFound";
 import Profile from "./pages/profile";
 import UpdateProfile from "./pages/updateProfile";
-
+import ForgotPassword from "./pages/forgotPassword";
+import ResetPassword from "./pages/resetPassword";
 
 function App() {
   return (
@@ -21,6 +22,8 @@ function App() {
         <Route path="/" element={<Home/>}/>
         <Route path="/profile" element={<Profile/>}/>
         <Route path="/update-profile" element={<UpdateProfile/>}/>
+        <Route path="/forgot-password" element={<ForgotPassword/>}/>
+        <Route path="/reset-password" element={<ResetPassword/>}/>
         
 
 
