@@ -9,6 +9,7 @@ import Profile from "./pages/profile";
 import UpdateProfile from "./pages/updateProfile";
 import ForgotPassword from "./pages/forgotPassword";
 import ResetPassword from "./pages/resetPassword";
+import Transactions from "./pages/transactions";
 
 function App() {
   return (
@@ -24,8 +25,7 @@ function App() {
         <Route path="/update-profile" element={<UpdateProfile/>}/>
         <Route path="/forgot-password" element={<ForgotPassword/>}/>
         <Route path="/reset-password" element={<ResetPassword/>}/>
-        
-
+        <Route path="/transactions" element={<Transactions/>}/>
 
         {/* 404 Not Found error */}
         <Route path="*" element={<NotFound/>}/>
