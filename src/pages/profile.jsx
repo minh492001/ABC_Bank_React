@@ -57,6 +57,7 @@ const Profile = () => {
     const handleFileSelect = (event) => {
         const file = event.target.files[0]
         if (file) {
+
             // validate file type
             if (!file.type.startsWith('image/')) {
                 setError('Please select an image file')
@@ -177,7 +178,7 @@ const Profile = () => {
                                     </div>
                                     <div className="account-balance">
                                         <label>Balance</label>
-                                        <p>{account.currency} {account.balance.toFixed(2)}</p>
+                                        <p>{account.currency} {account.balance.toLocaleString("vi-VN")}</p>
                                     </div>
                                     <div className="account-created">
                                         <label>Created On</label>
@@ -189,7 +190,7 @@ const Profile = () => {
                                     <h4>Recent Transactions</h4>
                                     {account.transactions && account.transactions.length > 0 ? (
                                         <div className="transactions-list">
-                                            {account.transactions.slice(0, 5).map(transaction => (
+                                            {[...account.transactions].reverse().map(transaction => (
                                                 <div key={transaction.id} className="transaction-item">
                                                     <div className="transaction-info">
                                                         <span className="transaction-type">{transaction.transactionType}</span>
@@ -202,7 +203,7 @@ const Profile = () => {
                                                         <p className={`transaction-amount ${transaction.transactionType.toLowerCase()}`}>
                                                             {transaction.transactionType === 'WITHDRAWAL' ||
                                                                 transaction.transactionType === 'TRANSFER' ? '-' : '+'}
-                                                            {account.currency} {Math.abs(transaction.amount).toFixed(2)}
+                                                            {account.currency} {Math.abs(transaction.amount).toLocaleString("vi-VN")}
                                                         </p>
                                                     </div>
                                                     {transaction.sourceAccount && transaction.destinationAccount && (
