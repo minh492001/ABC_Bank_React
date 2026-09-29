@@ -76,8 +76,15 @@ const Transactions = () => {
         return new Date(dateString).toLocaleString()
     }
 
-    const formatAmount = (amount, type) => {
-        const sign = type === 'DEPOSIT' ? '+': '-'
+    const formatAmount = (amount, type, destinationAccount) => {
+        let sign = '-'
+
+        if (type === 'DEPOSIT'){
+            sign = '+'
+        } else if (type === 'TRANSFER' && destinationAccount === selectedAccount){
+            sign = '+'
+        }
+
         return `${sign}${Math.abs(amount).toLocaleString("vi-VN")} VND`
     }
 
