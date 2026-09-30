@@ -164,7 +164,7 @@ const Transfer = () => {
                             <select id="accountNumber" name="accountNumber" value={formData.accountNumber} onChange={handleChange} required>
                                 {userAccounts.map(account => (
                                     <option key={account.id} value={account.accountNumber}>
-                                        {account.accountNumber} - {account.accountType} ({account.currency} {account.balance.toLocaleString("vi-VN")})
+                                        {account.accountNumber} - {account.accountType} ({account.balance.toLocaleString("vi-VN")} {account.currency})
                                     </option>
                                 ))}
                             </select>
