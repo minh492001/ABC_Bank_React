@@ -98,19 +98,19 @@ export const apiService = {
 
     // Auditor API
     getSystemTotals: () => {
-        return api.get('/audit/totals')
+        return api.get('/auditor/totals')
     },
     findUserByEmail: (email) => {
-        return api.get(`/audit/users?email=${email}`)
+        return api.get(`/auditor/users?email=${email}`)
     },
     findAccountByAccountNumber: (accountNumber) => {
-        return api.get(`/audit/accounts?accountNumber=${accountNumber}`)
+        return api.get(`/auditor/accounts?accountNumber=${accountNumber}`)
     },
     getTransactionsByAccountNumber: (accountNumber) => {
-        return api.get(`/audit/transactions/by-account?accountNumber=${accountNumber}`)
+        return api.get(`/auditor/transactions/by-account?accountNumber=${accountNumber}`)
     },
     getTransactionById: (id) => {
-        return api.get(`/audit/transactions/by-id?id=${id}`)
+        return api.get(`/auditor/transactions/by-id?id=${id}`)
     }
 }
 
