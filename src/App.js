@@ -12,6 +12,7 @@ import ResetPassword from "./pages/resetPassword";
 import Transactions from "./pages/transactions";
 import Transfer from "./pages/transfer";
 import AuditorDashboard from "./pages/auditorDashboard";
+import { CustomerRoute, AuditorRoute } from "./services/guard";
 
 function App() {
   return (
@@ -23,13 +24,13 @@ function App() {
         <Route path="/login" element={<Login/>}/>
         <Route path="/home" element={<Home/>}/>
         <Route path="/" element={<Home/>}/>
-        <Route path="/profile" element={<Profile/>}/>
-        <Route path="/update-profile" element={<UpdateProfile/>}/>
+        <Route path="/profile" element={<CustomerRoute element={<Profile/>}/>}/>
+        <Route path="/update-profile" element={<CustomerRoute element={<UpdateProfile/>}/>}/>
         <Route path="/forgot-password" element={<ForgotPassword/>}/>
         <Route path="/reset-password" element={<ResetPassword/>}/>
-        <Route path="/transactions" element={<Transactions/>}/>
-        <Route path="/transfer" element={<Transfer/>}/>
-        <Route path="/auditor-dashboard" element={<AuditorDashboard/>}/>
+        <Route path="/transactions" element={<CustomerRoute element={<Transactions/>}/>}/>
+        <Route path="/transfer" element={<CustomerRoute element={<Transfer/>}/>}/>
+        <Route path="/auditor-dashboard" element={<AuditorRoute element={<AuditorDashboard/>}/>}/>
         
         {/* 404 Not Found error */}
         <Route path="*" element={<NotFound/>}/>

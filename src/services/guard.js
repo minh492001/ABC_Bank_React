@@ -14,7 +14,7 @@ export const CustomerRoute = ({element: Component}) => {
 export const AuditorRoute = ({element: Component}) => {
     const location = useLocation()
     
-    return apiService.isAdmin() || apiService.isAuditor ? (
+    return apiService.isAdmin() || apiService.isAuditor() ? (
         Component
     ):(
         <Navigate to="/login" replace state={{from: location}}/>
